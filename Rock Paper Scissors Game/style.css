@@ -1,0 +1,140 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background: #e4ebf3;
+  color: #1d2733;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 16px;
+}
+
+.game {
+  background: #ffffff;
+  width: 100%;
+  max-width: 460px;
+  padding: 28px 24px;
+  border-radius: 14px;
+  box-shadow: 0 6px 20px rgba(29, 39, 51, 0.12);
+  text-align: center;
+}
+
+h1 {
+  font-size: 1.8rem;
+}
+
+.subtitle {
+  color: #5c6b7a;
+  margin: 6px 0 20px;
+}
+
+.scoreboard {
+  display: flex;
+  justify-content: center;
+  gap: 16px;
+  margin-bottom: 20px;
+}
+
+.score-box {
+  flex: 1;
+  background: #eef3f8;
+  border-radius: 10px;
+  padding: 10px;
+}
+
+.score-name {
+  display: block;
+  font-size: 0.9rem;
+  color: #5c6b7a;
+}
+
+.score-number {
+  font-size: 2rem;
+  font-weight: bold;
+}
+
+.arena {
+  display: flex;
+  justify-content: space-around;
+  margin-bottom: 16px;
+}
+
+.big-emoji {
+  display: block;
+  font-size: 3.5rem;
+  line-height: 1.2;
+}
+
+.label {
+  font-size: 0.85rem;
+  color: #5c6b7a;
+}
+
+.message {
+  min-height: 28px;
+  font-size: 1.15rem;
+  font-weight: 600;
+  margin-bottom: 18px;
+}
+
+.message.win { color: #1f8a70; }
+.message.lose { color: #c8553d; }
+.message.draw { color: #5c6b7a; }
+
+.buttons {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 16px;
+}
+
+.choice-btn {
+  flex: 1;
+  font-size: 2rem;
+  padding: 12px 6px;
+  border: 2px solid #1d2733;
+  background: #ffffff;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.choice-btn span {
+  display: block;
+  font-size: 0.85rem;
+  margin-top: 4px;
+}
+
+.choice-btn:hover {
+  background: #1d2733;
+  color: #ffffff;
+}
+
+.choice-btn:focus-visible,
+.reset-btn:focus-visible {
+  outline: 3px solid #1f8a70;
+  outline-offset: 2px;
+}
+
+.choice-btn:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+.reset-btn {
+  padding: 8px 18px;
+  border: none;
+  background: #5c6b7a;
+  color: #ffffff;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 0.95rem;
+}
+
+.reset-btn:hover {
+  background: #1d2733;
+}
